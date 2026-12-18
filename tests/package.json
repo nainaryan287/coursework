@@ -1,0 +1,13 @@
+{
+  "name": "coursework-tests",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test:local": "node --test local.test.mjs",
+    "test:rls": "node rls.test.mjs",
+    "test": "npm run test:local && npm run test:rls"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.3"
+  }
+}
